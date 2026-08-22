@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from 'react';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export default function HeroVisual() {
   const videoRef = useRef(null);
 
@@ -17,7 +19,7 @@ export default function HeroVisual() {
       <video
         ref={videoRef}
         className="hero__video-el"
-        src="/videos/hero-loop.mp4"
+        src={`${BASE_PATH}/videos/hero-loop.mp4`}
         autoPlay
         loop
         muted

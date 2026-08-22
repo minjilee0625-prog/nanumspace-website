@@ -6,6 +6,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Button from './Button';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 const NAV_ITEMS = [
   { key: 'home', label: '홈', href: '/' },
   { key: 'about', label: '회사소개', href: '/about' },
@@ -63,7 +65,7 @@ export default function SiteHeader() {
         <div className="container site-header__bar">
           <Link className="site-header__logo" href="/">
             <Image
-              src="/logo/nanumspace-logo.png"
+              src={`${BASE_PATH}/logo/nanumspace-logo.png`}
               alt="NANUMSPACE"
               width={115}
               height={38}

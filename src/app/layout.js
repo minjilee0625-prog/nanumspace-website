@@ -12,6 +12,8 @@ import '@/styles/pages/services.css';
 import '@/styles/pages/research.css';
 import '@/styles/pages/careers.css';
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export const metadata = {
   title: {
     default: 'NANUMSPACE | AI 기반 임상시험 혁신기업',
@@ -19,7 +21,7 @@ export const metadata = {
   },
   description:
     '나눔스페이스는 디지털 기술과 의학 전문성을 통합해 글로벌 헬스케어 혁신을 이끄는 AI 기반 임상시험(CRO) 전문기업입니다.',
-  icons: { icon: '/favicon.svg' },
+  icons: { icon: `${BASE_PATH}/favicon.svg` },
 };
 
 export const viewport = {
