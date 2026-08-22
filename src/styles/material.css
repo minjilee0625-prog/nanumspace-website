@@ -1,0 +1,70 @@
+/* ---- Material Design touches (principles only, no component library) ---- */
+
+/* Elevation scale, mapped onto our dark surfaces */
+.elevation-1 {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.elevation-2 {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4), 0 2px 4px rgba(0, 0, 0, 0.32);
+}
+
+.elevation-3 {
+  box-shadow: var(--shadow-md);
+}
+
+.elevation-4 {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Icon-button state layer (Material "hover state layer" on circular icon buttons) */
+.icon-btn {
+  position: relative;
+  border-radius: var(--radius-full);
+  isolation: isolate;
+}
+
+.icon-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: currentColor;
+  opacity: 0;
+  transition: opacity var(--duration-fast) var(--ease-standard);
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .icon-btn:hover::before {
+    opacity: 0.08;
+  }
+}
+
+.icon-btn:active::before {
+  opacity: 0.14;
+}
+
+/* Ripple container: clip the ripple to the element's shape */
+.ripple-surface {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: var(--radius-full);
+  background: currentColor;
+  opacity: 0.28;
+  transform: scale(0);
+  pointer-events: none;
+  animation: ripple-expand 600ms var(--ease-standard) forwards;
+}
+
+@keyframes ripple-expand {
+  to {
+    transform: scale(1);
+    opacity: 0;
+  }
+}

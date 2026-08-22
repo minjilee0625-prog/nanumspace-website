@@ -1,0 +1,112 @@
+:root {
+  /* ---- Color: surfaces (dark-first, data/health-tech tone) ---- */
+  --color-white: #ffffff;
+  --color-bg: #0b0e14;
+  --color-bg-alt: #10141c;
+  --color-bg-strong: #171c26;
+  --color-surface: #151a23;
+  --color-border: #232a36;
+  --color-border-strong: #333c4a;
+
+  /* ---- Color: text ---- */
+  --color-text-primary: #f4f6f9;
+  --color-text-secondary: #aeb6c2;
+  --color-text-muted: #6d7686;
+
+  /* ---- Color: primary accent (bright signal blue) ---- */
+  --color-primary-500: #2f8cff;
+  --color-primary-400: #5ca8ff;
+  --color-primary-tint: rgba(47, 140, 255, 0.14);
+
+  /* ---- Color: secondary accent (data/teal, used sparingly) ---- */
+  --color-accent-teal: #22d3c5;
+  --color-accent-teal-tint: rgba(34, 211, 197, 0.14);
+
+  /* ---- Color: status (monitoring/data states) ---- */
+  --color-status-good: #34d399;
+  --color-status-good-bg: rgba(52, 211, 153, 0.14);
+  --color-status-caution: #fbbf24;
+  --color-status-caution-bg: rgba(251, 191, 36, 0.14);
+  --color-status-warning: #fb923c;
+  --color-status-warning-bg: rgba(251, 146, 60, 0.14);
+  --color-status-critical: #f87171;
+  --color-status-critical-bg: rgba(248, 113, 113, 0.14);
+
+  /* ---- Semantic mapping ---- */
+  --bg-page: var(--color-bg);
+  --bg-section-alt: var(--color-bg-alt);
+  --bg-strong: var(--color-bg-strong);
+  --bg-card: var(--color-surface);
+  --bg-chip-muted: rgba(255, 255, 255, 0.06);
+  --text-primary: var(--color-text-primary);
+  --text-secondary: var(--color-text-secondary);
+  --text-muted: var(--color-text-muted);
+  --text-on-accent: #ffffff;
+  --border-default: var(--color-border);
+  --border-strong: var(--color-border-strong);
+  --stroke-subtle: rgba(255, 255, 255, 0.18);
+  --accent: var(--color-primary-500);
+  --accent-hover: var(--color-primary-400);
+  --accent-tint: var(--color-primary-tint);
+  --data-accent: var(--color-accent-teal);
+  --data-accent-tint: var(--color-accent-teal-tint);
+
+  /* ---- Typography ---- */
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    'Malgun Gothic', 'Apple SD Gothic Neo', system-ui, sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.125rem;
+  --font-size-lg: 1.375rem;
+  --font-size-xl: clamp(1.75rem, 1.4rem + 1vw, 2.25rem);
+  --font-size-2xl: clamp(2.25rem, 1.8rem + 1.5vw, 3rem);
+  --font-size-3xl: clamp(2.75rem, 2rem + 2.5vw, 4rem);
+
+  --line-height-heading: 1.25;
+  --line-height-body: 1.7;
+  --line-height-tight: 1.15;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ---- Spacing (0.5rem grid) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ---- Layout ---- */
+  --container-max: 75rem;
+  --container-padding: clamp(1rem, 4vw, 3rem);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-full: 999px;
+
+  /* ---- Breakpoints (reference only; em-based in media queries) ---- */
+  --bp-sm: 40em;
+  --bp-md: 48em;
+  --bp-lg: 64em;
+  --bp-xl: 80em;
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 560ms;
+
+  /* ---- Shadow (tuned for dark surfaces) ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 48px rgba(0, 0, 0, 0.55);
+}
